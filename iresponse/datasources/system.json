@@ -1,0 +1,9 @@
+{
+    "key" : "system",
+    "driver": "pgsql",
+    "host": "194.32.78.215",
+    "port": "5432",
+    "database": "ir_system",
+    "username": "admin",
+    "password": "pW@ZpDctSzc5w"
+}
