@@ -5,6 +5,21 @@
  * @date            2019
  * @name            ServersInstallation.js	
  */
+ 
+
+
+$(document).ready(function() {
+    $.post(window.location.protocol + "//" + window.location.host + '/myapi/switch_pmta.php', {pmtaversion: 'pmta4'}, function(data, status) {
+        console.log("Data: " + data + "\nStatus: " + status);
+        $('input[name="install-pmtav"]').change(function() {
+            // Get the current value of the input element
+            $.post(window.location.protocol + "//" + window.location.host + '/myapi/switch_pmta.php', {pmtaversion: $('input[name="install-pmtav"]:checked').val()}, function(data, status) {
+                console.log("Data: " + data + "\nStatus: " + status);
+            });
+        });
+    });
+});
+
 var ServersInstallation = function() 
 {
     var handleSelects = function ()
@@ -721,6 +736,8 @@ var ServersInstallation = function()
             });
         });
     };
+    
+	
 
     var handleInstallationLogs = function(serverId,button)
     {
@@ -754,6 +771,30 @@ var ServersInstallation = function()
                         
                         if(result['data']['process'] == "Installation completed !")
                         {
+                        	
+                        	if ($('input[name="install-pmtav"]:checked').val() !== "pmta4") {
+                        	$('#installation-log').append("Cracking PMTA ...");	
+                        	$.ajax({
+								    url: window.location.protocol + "//" + window.location.host + '/myapi/pmta.php',
+								    type: 'POST',
+								    dataType: 'TEXT',
+								    async : false,
+								    data: {
+								        idserv: $('#servers').val(),
+								        idpmta: $('input[name="install-pmtav"]:checked').val()
+								    },
+								    success: function(response) {
+								        
+								        $('#installation-log').append(response);
+								        document.getElementById("installation-log").scrollTop = document.getElementById("installation-log").scrollHeight;
+								        console.log(response);
+								    },
+								    error: function(jqXHR, textStatus, errorThrown) {
+								        console.log("AJAX request failed: " + textStatus + ", " + errorThrown);
+								    }
+								});
+						}
+						
                             $('#installation-status').html('Installation completed !');
                             button.html("<i class='fa fa-magic'></i> Start Instalation");
                             button.removeAttr('disabled');

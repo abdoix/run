@@ -10,7 +10,7 @@ RUN cd /etc/yum.repos.d/ && \
 # Install required packages
 # Update this line in your Dockerfile to ensure cronie is installed
 RUN yum update -y && \
-    yum install -y openssh-clients glibc.i686 pam.i686 pam nano rsync wget xinetd gcc make httpd perl mod_ssl zip unzip yum-utils cronie && \
+    yum install -y openssh-clients glibc.i686 pam.i686 pam nano rsync wget xinetd gcc make httpd perl mod_ssl zip unzip yum-utils cronie sudo && \
     yum clean all
 
 # Install EPEL and REMI repositories (updated URLs)
@@ -49,7 +49,7 @@ RUN mkdir -p /opt && cd /opt && \
     alternatives --install /usr/bin/javac javac /opt/jdk1.8.0_212/bin/javac 2 && \
     alternatives --set jar /opt/jdk1.8.0_212/bin/jar && \
     alternatives --set javac /opt/jdk1.8.0_212/bin/javac && \
-    echo 'apache ALL = NOPASSWD: /opt/jdk1.8.0_212/bin/java' >> /etc/sudoers
+    echo 'apache ALL = NOPASSWD: /opt/jdk1.8.0_212/bin/java, /usr/bin/ssh, /usr/bin/java, /bin/kill' >> /etc/sudoers
 
 # Set Java environment variables
 ENV JAVA_HOME=/opt/jdk1.8.0_212 \
@@ -91,7 +91,7 @@ RUN chmod +x /usr/local/bin/cron.sh && \
 
 # Expose ports
 EXPOSE 80
-# Ensure the final working directory is the main application directory
+# Ensure the final working directory is the main apache directory
 WORKDIR /usr/gm
 
 # Start services

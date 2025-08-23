@@ -46,3 +46,308 @@
 	at java.lang.Integer.parseInt(Integer.java:615)
 	at tech.iresponse.Bootstrap.main(Unknown Source)
 
+[ 2025-08-23 19:35:12 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:35:39 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:37:51 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:39:51 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:41:54 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:45:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:47:09 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:47:47 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:51:08 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:51:10 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:51:25 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 19:51:32 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:07:31 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:08:23 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:11:36 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:12:52 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:15:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:15:50 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:17:37 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:17:55 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:18:20 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:25:00 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:27:43 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:29:38 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:30:03 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:35:24 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:39:39 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:42:27 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:45:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 20:53:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:00:51 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:00:51 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:00:51 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:00:51 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:01:36 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:03:48 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:04:27 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:04:56 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:06:31 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:07:36 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:07:43 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:08:03 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:11:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:11:12 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:11:21 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:15:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:15:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:23:13 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:28:22 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:30:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:30:04 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:38:24 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:43:49 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:45:01 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:45:03 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:45:03 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 21:59:10 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 22:00:06 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 22:00:06 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 22:00:06 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
+[ 2025-08-23 22:00:06 ] ERROR in tech.iresponse.break.do : java.lang.NumberFormatException: null
+	at java.lang.Integer.parseInt(Integer.java:542)
+	at java.lang.Integer.parseInt(Integer.java:615)
+	at tech.iresponse.Bootstrap.main(Unknown Source)
+
