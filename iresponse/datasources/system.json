@@ -1,9 +1,9 @@
 {
     "key" : "system",
     "driver": "pgsql",
-    "host": "194.32.78.215",
+    "host": "postgres",
     "port": "5432",
     "database": "ir_system",
     "username": "admin",
-    "password": "pW@ZpDctSzc5w"
+    "password": "pW@ZpDctSzc5w@ii1"
 }

@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  iresponse:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    platform: linux/amd64
+    container_name: iresponse
+    restart: always
+    ports:
+      - "80:80"
+    volumes:
+      - ./iresponse:/usr/gm
+    depends_on:
+      - postgres
+    networks:
+      - iresponse-network
+
+  postgres:
+    image: postgres:12
+    platform: linux/amd64
+    container_name: postgres
+    restart: always
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: pW@ZpDctSzc5w@ii1
+      POSTGRES_DB: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./init-db.sh:/docker-entrypoint-initdb.d/init-db.sh
+      - ./run-migrations.sh:/run-migrations.sh
+      - ./iresponse:/usr/gm
+      - ./postgresql.conf:/etc/postgresql/postgresql.conf
+      - ./pg_hba.conf:/etc/postgresql/pg_hba.conf
+    command: postgres -c config_file=/etc/postgresql/postgresql.conf
+    networks:
+      - iresponse-network
+
+  pgadmin:
+    image: dpage/pgadmin4
+    platform: linux/amd64
+    container_name: pgadmin
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin-data:/var/lib/pgadmin
+    depends_on:
+      - postgres
+    networks:
+      - iresponse-network
+
+networks:
+  iresponse-network:
+    driver: bridge
+
+volumes:
+  postgres-data:
+  pgadmin-data:

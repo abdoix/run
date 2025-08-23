@@ -295,7 +295,7 @@ chkconfig postgresql-11 on
 
 --------------------------------
 
-echo " Upload Crack to /usr/gm/app/api/lib/"
+echo " add iresponse.jar  to /usr/gm/app/api/lib/"
 FTP directory /usr/gm/app/api/lib/
 cd /usr/gm/app/api/lib/
 java -jar iresponse.jar
